@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: wheat;
+}
+#a{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    
+    
+
+}
+main >div > #a{
+    display: flex;
+    
+    
+    
+
+    
+
+
+}
+
